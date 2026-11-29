@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "generated_at": "2026-11-22T00:39:24+00:00",
-  "symbols": 1910,
+  "generated_at": "2026-11-29T01:28:04+00:00",
+  "symbols": 1911,
   "with_market_cap": 1366,
   "nifty50": 50,
   "nifty100": 50,
@@ -46,10 +46,10 @@
    "mcap_source": "screener.in"
   },
   "AAATECH": {
-   "mcap_cr": 131.0,
-   "cmp": 102.0,
-   "shares": 12843137,
-   "as_of": "2026-10-25",
+   "mcap_cr": 122.0,
+   "cmp": 95.3,
+   "shares": 12801679,
+   "as_of": "2026-11-29",
    "mcap_source": "screener.in"
   },
   "AADHARHFC": {
@@ -575,10 +575,10 @@
    "checked": "2026-11-15"
   },
   "AGARWALEYE": {
-   "mcap_cr": 15025.0,
-   "cmp": 474.0,
-   "shares": 316983122,
-   "as_of": "2026-10-25",
+   "mcap_cr": 19318.0,
+   "cmp": 581.0,
+   "shares": 332495697,
+   "as_of": "2026-11-29",
    "mcap_source": "screener.in"
   },
   "AGARWALTUF": {
@@ -634,10 +634,10 @@
    "checked": "2026-11-15"
   },
   "AHIMSA": {
-   "mcap_cr": 14.1,
-   "cmp": 25.8,
-   "shares": 5465116,
-   "as_of": "2026-10-25",
+   "mcap_cr": 14.8,
+   "cmp": 27.0,
+   "shares": 5481481,
+   "as_of": "2026-11-29",
    "mcap_source": "screener.in"
   },
   "AHLUCONT": {
@@ -952,10 +952,10 @@
    "tier": "NIFTY500"
   },
   "ANAWIL": {
-   "mcap_cr": 974.0,
+   "mcap_cr": 975.0,
    "cmp": 390.0,
-   "shares": 24974359,
-   "as_of": "2026-10-25",
+   "shares": 25000000,
+   "as_of": "2026-11-29",
    "mcap_source": "screener.in"
   },
   "ANDHRAPAP": {
@@ -972,7 +972,7 @@
    "shares": 135494155,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "ANGELONE": {
    "name": "Angel One Ltd.",
@@ -1102,7 +1102,7 @@
    "shares": 31275362,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "APLAPOLLO": {
    "name": "APL Apollo Tubes Ltd.",
@@ -1201,7 +1201,7 @@
    "shares": 325808824,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "ARDEE": {
    "mcap_cr": null,
@@ -1209,7 +1209,7 @@
    "shares": 315010142,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "ARE&M": {
    "name": "Amara Raja Energy & Mobility Ltd.",
@@ -1514,7 +1514,7 @@
    "shares": 24998519,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "ATALREAL": {
    "mcap_cr": null,
@@ -1714,7 +1714,7 @@
    "shares": 71485507,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "AWHCL": {
    "mcap_cr": null,
@@ -1722,7 +1722,7 @@
    "shares": 28383562,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-10-25"
+   "checked": "2026-11-29"
   },
   "AWL": {
    "name": "AWL Agri Business Ltd.",
@@ -2002,7 +2002,7 @@
   },
   "BANKADD": {
    "mcap_cr": null,
-   "checked": "2026-10-25",
+   "checked": "2026-11-29",
    "mcap_source": "screener.in:not_found"
   },
   "BANKBARODA": {
@@ -2017,12 +2017,12 @@
   },
   "BANKBEES": {
    "mcap_cr": null,
-   "checked": "2026-10-25",
+   "checked": "2026-11-29",
    "mcap_source": "screener.in:not_found"
   },
   "BANKIETF": {
    "mcap_cr": null,
-   "checked": "2026-10-25",
+   "checked": "2026-11-29",
    "mcap_source": "screener.in:not_found"
   },
   "BANKINDIA": {
@@ -2038,7 +2038,7 @@
   },
   "BANKNIFTY1": {
    "mcap_cr": null,
-   "checked": "2026-10-25",
+   "checked": "2026-11-29",
    "mcap_source": "screener.in:not_found"
   },
   "BANSALWIRE": {
@@ -2101,7 +2101,7 @@
   },
   "BBNPNBETF": {
    "mcap_cr": null,
-   "checked": "2026-10-25",
+   "checked": "2026-11-29",
    "mcap_source": "screener.in:not_found"
   },
   "BBOX": {
@@ -3111,8 +3111,8 @@
    "shares": 400962567,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "CHAVDA": {
    "mcap_cr": null,
@@ -3203,8 +3203,8 @@
    "shares": 379110512,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "CIPLA": {
    "name": "Cipla Ltd.",
@@ -3252,8 +3252,8 @@
    "mcap_source": "screener.in:not_found",
    "name": "Clean Max Enviro Energy Solutions Ltd.",
    "isin": "INE647U01026",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "CLSEL": {
    "mcap_cr": null,
@@ -3709,8 +3709,8 @@
    "shares": 277200828,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY100",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY100"
   },
   "CUPID": {
    "mcap_cr": 49168.0,
@@ -3954,8 +3954,8 @@
    "shares": 750225000,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "DELTACORP": {
    "mcap_cr": 2054.0,
@@ -3997,8 +3997,8 @@
    "shares": 1228870968,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "DHABRIYA": {
    "mcap_cr": 516.0,
@@ -4140,8 +4140,8 @@
    "shares": 265468951,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY100",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY100"
   },
   "DIXON": {
    "name": "Dixon Technologies (India) Ltd.",
@@ -4181,8 +4181,8 @@
    "shares": 652271823,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY100",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY100"
   },
   "DOLLEX": {
    "mcap_cr": null,
@@ -4242,8 +4242,8 @@
    "shares": 834678363,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY50",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY50"
   },
   "DSSL": {
    "mcap_cr": null,
@@ -4278,8 +4278,7 @@
    "isin": "DUM545A01024",
    "mcap_cr": null,
    "checked": "2026-11-22",
-   "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500"
+   "mcap_source": "screener.in:not_found"
   },
   "DURLAX": {
    "mcap_cr": null,
@@ -4456,8 +4455,8 @@
    "shares": 224615385,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "ELECTCAST": {
    "mcap_cr": 4032.0,
@@ -4515,8 +4514,8 @@
    "shares": 437018970,
    "as_of": "2026-10-11",
    "mcap_source": "screener.in:not_found",
-   "tier": "NIFTY500",
-   "checked": "2026-11-22"
+   "checked": "2026-11-22",
+   "tier": "NIFTY500"
   },
   "EMAPARTNER": {
    "mcap_cr": null,
@@ -6100,6 +6099,11 @@
    "as_of": "2026-09-27",
    "mcap_source": "screener.in",
    "tier": "NIFTY500"
+  },
+  "HEGRAPHITE": {
+   "tier": "NIFTY500",
+   "name": "HEG Ltd.",
+   "isin": "INE0Y9J01020"
   },
   "HERANBA": {
    "mcap_cr": 751.0,
