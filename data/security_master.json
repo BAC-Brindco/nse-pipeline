@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "generated_at": "2026-12-06T01:49:54+00:00",
-  "symbols": 1916,
-  "with_market_cap": 1365,
+  "generated_at": "2026-12-13T08:48:12+00:00",
+  "symbols": 1920,
+  "with_market_cap": 1366,
   "nifty50": 50,
   "nifty100": 50,
   "nifty500": 400,
@@ -437,10 +437,10 @@
    "checked": "2026-11-15"
   },
   "ADVANCE": {
-   "mcap_cr": 770.0,
-   "cmp": 120.0,
-   "shares": 64166667,
-   "as_of": "2026-11-08",
+   "mcap_cr": 764.0,
+   "cmp": 119.0,
+   "shares": 64201681,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in"
   },
   "ADVENTHTL": {
@@ -516,6 +516,13 @@
    "cmp": 243.0,
    "shares": 103415638,
    "as_of": "2026-11-22",
+   "mcap_source": "screener.in"
+  },
+  "AESTHETIK": {
+   "mcap_cr": 114.0,
+   "cmp": 66.1,
+   "shares": 17246596,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in"
   },
   "AETHER": {
@@ -718,10 +725,10 @@
    "checked": "2026-12-06"
   },
   "AJMERA": {
-   "mcap_cr": 2549.0,
-   "cmp": 130.0,
-   "shares": 196076923,
-   "as_of": "2026-11-08",
+   "mcap_cr": 2747.0,
+   "cmp": 140.0,
+   "shares": 196214286,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in"
   },
   "AJOONI": {
@@ -731,6 +738,13 @@
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
    "checked": "2026-11-22"
+  },
+  "AJPACK": {
+   "mcap_cr": 239.0,
+   "cmp": 228.0,
+   "shares": 10482456,
+   "as_of": "2026-12-13",
+   "mcap_source": "screener.in"
   },
   "AKG": {
    "mcap_cr": null,
@@ -770,10 +784,10 @@
    "checked": "2026-11-15"
   },
   "ALICON": {
-   "mcap_cr": 1362.0,
-   "cmp": 830.0,
-   "shares": 16409639,
-   "as_of": "2026-11-08",
+   "mcap_cr": 1692.0,
+   "cmp": 1031.0,
+   "shares": 16411251,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in"
   },
   "ALIVUS": {
@@ -833,10 +847,10 @@
    "checked": "2026-10-11"
   },
   "ALPEXSOLAR": {
-   "mcap_cr": 1814.0,
-   "cmp": 710.0,
-   "shares": 25549296,
-   "as_of": "2026-11-08",
+   "mcap_cr": 1774.0,
+   "cmp": 695.0,
+   "shares": 25525180,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in"
   },
   "ALPHA": {
@@ -1097,10 +1111,10 @@
    "mcap_source": "screener.in:not_found"
   },
   "AONESTEELS": {
-   "mcap_cr": 3055.0,
-   "cmp": 396.0,
-   "shares": 77146465,
-   "as_of": "2026-11-08",
+   "mcap_cr": 4249.0,
+   "cmp": 550.0,
+   "shares": 77254545,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in"
   },
   "APARINDS": {
@@ -1113,6 +1127,11 @@
    "mcap_source": "screener.in",
    "checked": "2026-10-11",
    "tier": "NIFTY500"
+  },
+  "APCOTEXIND": {
+   "mcap_cr": null,
+   "checked": "2026-12-13",
+   "mcap_source": "screener.in:not_found"
   },
   "APEX": {
    "mcap_cr": null,
@@ -1180,11 +1199,12 @@
    "tier": "NIFTY500"
   },
   "APSISAERO": {
-   "mcap_cr": 564.0,
+   "mcap_cr": null,
    "cmp": 468.0,
    "shares": 12051282,
    "as_of": "2026-11-08",
-   "mcap_source": "screener.in"
+   "mcap_source": "screener.in:not_found",
+   "checked": "2026-12-13"
   },
   "APTECHT": {
    "mcap_cr": 499.0,
@@ -1302,7 +1322,7 @@
    "shares": 31758242,
    "as_of": "2026-10-04",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08"
+   "checked": "2026-12-13"
   },
   "AROGRANITE": {
    "mcap_cr": null,
@@ -1331,7 +1351,7 @@
    "shares": 63071017,
    "as_of": "2026-10-04",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08"
+   "checked": "2026-12-13"
   },
   "ARTEMISMED": {
    "mcap_cr": null,
@@ -1542,6 +1562,11 @@
    "as_of": "2026-09-06",
    "mcap_source": "screener.in:not_found",
    "checked": "2026-11-15"
+  },
+  "ATAM": {
+   "mcap_cr": null,
+   "checked": "2026-12-13",
+   "mcap_source": "screener.in:not_found"
   },
   "ATGL": {
    "name": "Adani Total Gas Ltd.",
@@ -1827,10 +1852,10 @@
   "BAGMANE": {
    "name": "Bagmane Prime Office REIT",
    "isin": "INE2OVN25015",
-   "mcap_cr": 36210.0,
-   "cmp": 106.0,
-   "shares": 3416037736,
-   "as_of": "2026-11-08",
+   "mcap_cr": 36655.0,
+   "cmp": 108.0,
+   "shares": 3393981481,
+   "as_of": "2026-12-13",
    "mcap_source": "screener.in",
    "tier": "NIFTY500"
   },
@@ -2172,7 +2197,7 @@
   },
   "BCSSL": {
    "mcap_cr": null,
-   "checked": "2026-11-08",
+   "checked": "2026-12-13",
    "mcap_source": "screener.in:not_found"
   },
   "BDL": {
@@ -2207,7 +2232,7 @@
   },
   "BELDING": {
    "mcap_cr": null,
-   "checked": "2026-11-01",
+   "checked": "2026-12-13",
    "mcap_source": "screener.in:not_found"
   },
   "BELRISE": {
@@ -2257,7 +2282,7 @@
    "shares": 355789474,
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-01"
+   "checked": "2026-12-13"
   },
   "BFINVEST": {
    "mcap_cr": 1680.0,
@@ -2269,7 +2294,7 @@
   },
   "BFSI": {
    "mcap_cr": null,
-   "checked": "2026-11-01",
+   "checked": "2026-12-13",
    "mcap_source": "screener.in:not_found"
   },
   "BFUTILITIE": {
@@ -2294,7 +2319,7 @@
    "shares": 18617886,
    "as_of": "2026-09-20",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-01"
+   "checked": "2026-12-13"
   },
   "BHARATCOAL": {
    "mcap_cr": null,
@@ -2381,7 +2406,7 @@
    "shares": 23465347,
    "as_of": "2026-09-27",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-01"
+   "checked": "2026-12-13"
   },
   "BIKAJI": {
    "name": "Bikaji Foods International Ltd.",
@@ -2399,7 +2424,7 @@
    "shares": 13076923,
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-01"
+   "checked": "2026-12-13"
   },
   "BIOCON": {
    "name": "Biocon Ltd.",
@@ -2409,7 +2434,7 @@
    "shares": 1628235294,
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08",
+   "checked": "2026-12-13",
    "tier": "NIFTY500"
   },
   "BIOFILCHEM": {
@@ -2418,7 +2443,7 @@
    "shares": 16289855,
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08"
+   "checked": "2026-12-13"
   },
   "BIOPOL": {
    "mcap_cr": null,
@@ -2426,7 +2451,7 @@
    "shares": 10796646,
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08"
+   "checked": "2026-12-13"
   },
   "BIRDYS": {
    "mcap_cr": null,
@@ -2434,7 +2459,7 @@
    "shares": 7107728,
    "as_of": "2026-09-13",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08"
+   "checked": "2026-12-13"
   },
   "BIRET": {
    "name": "Brookfield India Real Estate Trust",
@@ -2444,7 +2469,7 @@
    "shares": 830515152,
    "as_of": "2026-10-04",
    "mcap_source": "screener.in:not_found",
-   "checked": "2026-11-08",
+   "checked": "2026-12-13",
    "tier": "NIFTY500"
   },
   "BIRLACABLE": {
